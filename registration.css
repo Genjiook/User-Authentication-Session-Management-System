@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#container {
+  width: 1400px;
+  display: flex;
+}
+
+#column1 {
+  background-color: rgb(0, 119, 255);
+  color: white;
+  flex: 26%;
+  padding: 60px;
+  font-size: 20px;
+}
+
+#div {
+  margin-top: 200px;
+}
+
+#column2 {
+  padding: 50px 20px 20px 20px;
+  background-color: rgb(235, 219, 219);
+  flex: 74%;
+}
+
+.lb {
+  font-size: 20px;
+}
+
+.para {
+  margin-top: 20px;
+  color: rgb(238, 227, 227);
+}
+
+.par {
+  font-size: 40px;
+}
+
+.lb1 {
+  display: block;
+  font-size: 25px;
+}
+
+input[type="text"] {
+  margin-bottom: 30px;
+  padding: 10px;
+  border: none;
+  border-bottom: 2px solid rgb(126, 123, 123);
+  background-color: rgb(235, 219, 219);
+  width: 550px;
+  height: 40px;
+  font-size: 20px;
+}
+
+input[type="text"].marg {
+  margin-bottom: 20px;
+}
+
+input[type="radio"] {
+  margin-bottom: 20px;
+}
+
+input[type="checkbox"] {
+  margin-bottom: 30px;
+  transform: scale(2);
+  margin-right: 15px;
+  background-color: rgb(238, 227, 227);
+}
+
+input[type="password"] {
+  margin-bottom: 30px;
+  padding: 10px;
+  border: none;
+  border-bottom: 2px solid rgb(126, 123, 123);
+  background-color: rgb(235, 219, 219);
+  width: 550px;
+  height: 40px;
+  font-size: 20px;
+}
+
+input[type="submit"] {
+  margin-bottom: 50px;
+  font-size: 20px;
+  padding: 5px;
+  background-color: green;
+  color: white;
+  width: 150px;
+  height: 40px;
+  border: none;
+}
+
+input[type="submit"]:hover {
+  cursor: pointer;
+  background-color: rgb(3, 102, 3);
+}
+
+#female {
+  margin-left: 58px;
+}
+
+form {
+  margin-left: 145px;
+}
