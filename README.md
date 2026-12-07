@@ -1,1 +1,1 @@
-# User-Authentication-Session-Management-System
+Developed a secure user authentication system with full-stack input validation using JavaScript and PHP to ensure data integrity and prevent duplicate email registrations. The system manages secure database persistence and implements session-based access control, automatically redirecting unauthorized users back to the login page to protect restricted routes
